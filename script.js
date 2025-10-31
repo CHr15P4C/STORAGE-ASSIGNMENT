@@ -22,5 +22,6 @@ clearButton.addEventListener("click", clearFunction);
 //clear function
 function clearFunction(){
     outputField.innerHTML = "Cleared";
-    localStorage.clear;
+    localStorage.clear();
+
 }
